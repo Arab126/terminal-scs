@@ -1,0 +1,44 @@
+{
+ "stan": "2026-12-26T20:54:27.653Z",
+ "legitymacje": {
+  "2894743": {
+   "status": "wazna",
+   "imie": "Hubert Kleszcz",
+   "stopien": "Młodszy aspirant",
+   "wydzial": "Urząd Celno-Skarbowy",
+   "wazna": "26.12.2027"
+  },
+  "3589949": {
+   "status": "wazna",
+   "imie": "Patryk Stonoga",
+   "stopien": "Inspektor",
+   "wydzial": "Wydział Wsparcia i Szkolenia",
+   "wazna": "26.12.2027"
+  },
+  "3876213": {
+   "status": "wazna",
+   "imie": "Bartosz Nowak",
+   "stopien": "Generał",
+   "wydzial": "Urząd Celno-Skarbowy",
+   "wazna": "26.12.2027"
+  },
+  "5181575": {
+   "status": "wazna",
+   "imie": "Ignacy Kosiba",
+   "stopien": "Aspirant",
+   "wydzial": "Urząd Celno-Skarbowy",
+   "wazna": "26.12.2027"
+  },
+  "6345670": {
+   "status": "wazna",
+   "imie": "Marcina Kowalski",
+   "stopien": "Starszy rachmistrz",
+   "wydzial": "Urząd Celno-Skarbowy",
+   "wazna": "26.12.2027"
+  },
+  "7508142": {
+   "status": "uniewazniona",
+   "od": "26.12.2026"
+  }
+ }
+}
